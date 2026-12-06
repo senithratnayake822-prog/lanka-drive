@@ -36,6 +36,12 @@ document.addEventListener("DOMContentLoaded", async () => {
                         </div>
                         <p class="user-email">${currentUser.email}</p>
                     </div>
+                </div>
+                 <div class="profile-stats">
+                     <div class="stat-item">
+
+                     </div>
+                 </div>
                 <div class="profile-action">
                     <button type="button" class="btn-book" onclick="window.location.href='after-singIn/vehical.html'">
                         + Book Another Vehicle
