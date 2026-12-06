@@ -1,7 +1,3 @@
-/* =========================================
-   Registration Page Stylesheet (register.css)
-   ========================================= */
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -36,18 +32,6 @@ body {
     border: 1px solid rgba(226, 232, 240, 0.8);
 }
 
-/* Badge */
-.badge {
-    display: inline-block;
-    background-color: #fef3c7;
-    color: #92400e;
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: 600;
-    margin-bottom: 16px;
-}
-
 /* Header Titles */
 .register-card h1 {
     font-size: 28px;
@@ -63,60 +47,6 @@ body {
     line-height: 1.5;
 }
 
-/* Google Auto-fill Button */
-.btn-google {
-    width: 100%;
-    padding: 12px;
-    background-color: #ffffff;
-    border: 1px solid #cbd5e1;
-    border-radius: 8px;
-    font-size: 14px;
-    font-weight: 600;
-    color: #334155;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    transition: background-color 0.2s ease;
-    margin-bottom: 20px;
-}
-
-.btn-google:hover {
-    background-color: #f8fafc;
-}
-
-.google-icon {
-    font-weight: bold;
-    color: #ea4335;
-}
-
-/* Divider */
-.divider {
-    text-align: center;
-    position: relative;
-    margin: 24px 0;
-}
-
-.divider::before {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 0;
-    right: 0;
-    height: 1px;
-    background-color: #e2e8f0;
-}
-
-.divider span {
-    position: relative;
-    background: #ffffff;
-    padding: 0 16px;
-    font-size: 11px;
-    font-weight: 700;
-    color: #94a3b8;
-    letter-spacing: 0.5px;
-}
 
 /* Section Title */
 .section-title {
@@ -125,28 +55,6 @@ body {
     color: #1e293b;
     margin-top: 30px;
     margin-bottom: 20px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.section-title span {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 24px;
-    height: 24px;
-    background-color: #e2e8f0;
-    color: #475569;
-    border-radius: 50%;
-    font-size: 12px;
-}
-
-.gdpr-text {
-    margin-left: auto;
-    font-size: 12px;
-    font-weight: 500;
-    color: #64748b;
 }
 
 /* Form Grid */

@@ -1,6 +1,3 @@
-/* =========================================
-   Sign-In Page Stylesheet (sing-in.css)
-   ========================================= */
 
 * {
     box-sizing: border-box;
@@ -144,14 +141,4 @@ body {
 
 .btn-register-small:hover {
     text-decoration: underline;
-}
-
-/* Responsive adjustments */
-@media (max-width: 520px) {
-    .signin-card {
-        padding: 24px;
-    }
-    .signin-header {
-        padding: 16px 20px;
-    }
 }
