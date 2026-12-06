@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit & Delete Vehicle by PK - LankaDrive Admin</title>
+    <link rel="stylesheet" href="../styles/edit-deleteVehical.css">
+</head>
+<body>
+    
+    <main class="signin-container">
+        <div class="signin-card">            
+            <h1>Edit or Delete Vehicle</h1>
+            <div class="spacer-sm"></div>
+
+            <!-- Primary Key Search Bar -->
+            <form id="pkSearchForm" class="search-form-group">
+                <div class="input-group">
+                    <label for="searchVehicleNumber">VEHICLE NUMBER</label>
+                    <div class="search-wrapper">
+                        <input type="text" id="searchVehicleNumber" class="form-control search-input" placeholder="e.g., WP-CAB-5678" required>
+                        <button type="submit" class="btn-submit search-btn">Search</button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Edit / Delete Form (Hidden until valid PK is loaded) -->
+            <form id="editDeleteVehicleForm" class="hidden-form">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="vehicleNumber">REGISTRATION NO. (PK - Read-Only)</label>
+                        <input type="text" id="vehicleNumber" class="form-control readonly-input" readonly>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="chassisNumber">CHASSIS NUMBER</label>
+                        <input type="text" id="chassisNumber" class="form-control" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="brand">BRAND</label>
+                        <input type="text" id="brand" class="form-control" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="model">MODEL</label>
+                        <input type="text" id="model" class="form-control" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="category">CATEGORY</label>
+                        <select id="category" class="form-control" required>
+                            <option value="Scooter">Scooter</option>
+                            <option value="Tuk-Tuk">Tuk-Tuk</option>
+                            <option value="Car">Car</option>
+                            <option value="Van">Van</option>
+                            <option value="Safari 4x4">Safari 4x4</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="seatingCapacity">SEATING CAPACITY</label>
+                        <input type="number" id="seatingCapacity" class="form-control" min="1" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="fuelType">FUEL TYPE </label>
+                        <select id="fuelType" class="form-control" required>
+                            <option value="Petrol">Petrol</option>
+                            <option value="Diesel">Diesel</option>
+                            <option value="Electric">Electric</option>
+                            <option value="Hybrid">Hybrid</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="range">RANGE</label>
+                        <input type="text" id="range" class="form-control" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="location">HUB LOCATION *</label>
+                        <select id="location" class="form-control" required>
+                            <option value="Colombo Main Hub">Colombo Main Hub</option>
+                            <option value="Gampaha Branch">Gampaha Branch</option>
+                            <option value="Dehiwala Station">Dehiwala Station</option>
+                            <option value="Hunupitiya Station">Hunupitiya Station</option>
+                            <option value="Bandaranaike International Airport (CMB)">Bandaranaike International Airport (CMB)</option>
+                            <option value="Matara Southern Hub">Matara Southern Hub</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="dailyRateLKR">DAILY RATE (LKR) *</label>
+                        <input type="number" id="dailyRateLKR" class="form-control" min="0" required>
+                    </div>
+                </div>
+
+                <div class="input-group file-group-margin">
+                    <label>CURRENT VEHICLE PHOTO PREVIEW</label>
+                    <div class="preview-box">
+                        <img id="currentImagePreview" src="" alt="Vehicle Photo" class="preview-image">
+                    </div>
+                    <label for="vehicleImage">UPDATE PHOTO</label>
+                    <input type="file" id="vehicleImage" accept="image/*" class="file-input">
+                </div>
+
+                <!-- Action Buttons Grid -->
+                <div class="action-buttons-grid">
+                    <button type="submit" class="btn-submit btn-save">Save Changes</button>
+                    <button type="button" id="deleteBtn" class="btn-submit btn-delete">Delete Vehicle</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Controller Script -->
+    <script src="../controls/edit-deleteVehical.js"></script>
+</body>
+</html>

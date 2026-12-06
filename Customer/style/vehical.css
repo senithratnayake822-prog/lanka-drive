@@ -1,0 +1,72 @@
+.filter {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 24px;
+    margin: 20px 24px 0;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #475569;
+}
+
+.filter button[type="button"] {
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+.filter button[type="button"]:hover {
+    border-color: #047857;
+    color: #047857;
+}
+
+.filter button[type="button"].active {
+    background-color: #047857;
+    border-color: #047857;
+    color: #ffffff;
+}
+
+.filter select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    font-family: inherit;
+    font-size: 13.5px;
+    color: #0f172a;
+    cursor: pointer;
+}
+
+.filter select:focus {
+    outline: none;
+    border-color: #047857;
+}
+
+.filter button[type="submit"] {
+    margin-left: auto;
+    padding: 9px 18px;
+    border-radius: 8px;
+    border: none;
+    background-color: #047857;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filter button[type="submit"]:hover {
+    background-color: #065f46;
+}

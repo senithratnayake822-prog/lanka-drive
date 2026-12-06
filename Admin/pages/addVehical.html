@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Vehicle - LankaDrive Admin</title>
+    <link rel="stylesheet" href="../styles/addVehicals.css">
+</head>
+<body>
+
+
+
+    <main class="signin-container">
+        <div class="signin-card" style="max-width: 600px;">
+            
+            <h1>Add New Vehicle</h1>
+            <p class="subtitle">Enter fleet specifications and upload an image to populate `vehicles.json`.</p>
+
+            <form id="addVehicleForm">
+                <div class="form-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; text-align: left;">
+                    <div class="input-group">
+                        <label for="vehicleNumber">REGISTRATION NO. *</label>
+                        <input type="text" id="vehicleNumber" placeholder="e.g., WP-CAB-5678" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="chassisNumber">CHASSIS NUMBER *</label>
+                        <input type="text" id="chassisNumber" placeholder="e.g., WDB210006..." required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="brand">BRAND *</label>
+                        <input type="text" id="brand" placeholder="e.g., Toyota" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="model">MODEL *</label>
+                        <input type="text" id="model" placeholder="e.g., KDH Turbo" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="category">CATEGORY *</label>
+                        <select id="category" required>
+                            <option value="">Select category</option>
+                            <option value="Scooter">Scooter</option>
+                            <option value="Tuk-Tuk">Tuk-Tuk</option>
+                            <option value="Car">Car</option>
+                            <option value="Van">Van</option>
+                            <option value="Safari 4x4">Safari 4x4</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="seatingCapacity">SEATING CAPACITY *</label>
+                        <input type="number" id="seatingCapacity" placeholder="e.g., 7" min="1" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="fuelType">FUEL TYPE *</label>
+                        <select id="fuelType" required>
+                            <option value="">Select fuel</option>
+                            <option value="Petrol">Petrol</option>
+                            <option value="Diesel">Diesel</option>
+                            <option value="Electric">Electric</option>
+                            <option value="Hybrid">Hybrid</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="range">RANGE / EFFICIENCY *</label>
+                        <input type="text" id="range" placeholder="e.g., 450 km" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="location">HUB LOCATION *</label>
+                        <select id="location" required>
+                            <option value="">Select location hub</option>
+                            <option value="Colombo Main Hub">Colombo Main Hub</option>
+                            <option value="Gampaha Branch">Gampaha Branch</option>
+                            <option value="Dehiwala Station">Dehiwala Station</option>
+                            <option value="Hunupitiya Station">Hunupitiya Station</option>
+                            <option value="Bandaranaike International Airport (CMB)">Bandaranaike International Airport (CMB)</option>
+                            <option value="Matara Southern Hub">Matara Southern Hub</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="dailyRateLKR">DAILY RATE (LKR) *</label>
+                        <input type="number" id="dailyRateLKR" placeholder="e.g., 12000" min="0" required>
+                    </div>
+                </div>
+
+                <div class="input-group" style="text-align: left; margin-top: 16px;">
+                    <label for="vehicleImage">VEHICLE PHOTO (JPG/PNG) *</label>
+                    <input type="file" id="vehicleImage" accept="image/*" required style="width: 100%; padding: 8px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;">
+                </div>
+                <br>
+                <button type="submit" class="btn-submit" style="margin-top: 20px;">Save Vehicle to Fleet →</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Add Vehicle Controller Script -->
+    <script src="../controls/addVehical.js"></script>
+</body>
+</html>

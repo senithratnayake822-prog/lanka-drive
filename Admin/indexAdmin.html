@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal Sign In - LankaDrive</title>
+    <link rel="stylesheet" href="styles/singIn.css">
+</head>
+<body>
+
+    <main class="signin-container">
+        <div class="signin-card">
+            
+            <h1>Admin Sign In</h1>
+            <p class="subtitle">Enter your administrator credentials to manage fleet inventory and active customer bookings.</p>
+
+            <form id="adminSignInForm">
+                <div class="input-group">
+                    <label for="usernameInput">ADMIN USERNAME</label>
+                    <input type="text" id="usernameInput" placeholder="Enter admin username" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="passwordInput">PASSWORD</label>
+                    <input type="password" id="passwordInput" placeholder="••••••••••••" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Sign In to Dashboard →</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Admin Sign-In Controller Script -->
+    <script src="controls/singIn.js"></script>
+</body>
+</html>

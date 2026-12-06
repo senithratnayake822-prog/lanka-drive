@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - LankaDrive</title>
+    <!-- Page Stylesheet -->
+    <link rel="stylesheet" href="../style/sing-in.css">
+    <link rel="stylesheet" href="../style/main.css">
+</head>
+<body>
+
+    <!-- Back to Home / Catalog Button (Top Right) -->
+    <header class="signin-header">
+        <a href="../index.html" class="back-home-btn">
+            ← Back to Home
+        </a>
+    </header>
+
+    <main class="signin-container">
+        <div class="signin-card">
+            <h2>Welcome Back, Traveler</h2>
+            <p class="subtitle">Sign in to manage your Sri Lanka vehicle reservations.</p>
+
+            <!-- Sign In Form -->
+            <form id="signInForm">
+                <div class="input-group">
+                    <label for="emailInput">Gmail or Email Address</label>
+                    <input type="email" id="emailInput" placeholder="traveler@gmail.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="passwordInput">Password</label>
+                    <input type="password" id="passwordInput" placeholder="••••••••••••" required>
+                </div>
+
+                <button type="submit" class="btn-submit" onclick="window.location.href='after-singIn/home.html'">Sign In</button>
+            </form>
+
+            <!-- Registration Link/Button -->
+            <div class="register-prompt">
+                <span>Don’t have an account?</span>
+                <a href="register.html" class="btn-register-small">Register</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sign-In Controller Script -->
+    <script src="../controls/sing-in/singIn.js"></script>
+</body>
+</html>
+

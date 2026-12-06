@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../components/header/header.css">
+    <link rel="stylesheet" href="../../components/vehical_card/vehical_card.css">
+    <link rel="stylesheet" href="../../style/vehical.css">
+    <link rel="stylesheet" href="../../style/main.css">
+    <link rel="stylesheet" href="../../components/footer/footer.css">
+    <title>Vehicals</title>
+</head>
+
+<body>
+<header>
+    <div class="logo">
+        <span>LankaDrive</span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="../../index.html#contact-us">Contact us</a></li>
+            <li><a href="../../index.html#about">About</a></li>
+            <li><a href="#" class="current_page">Vehicals</a></li>
+        </ul>
+    </nav>
+    <button type="button" onclick="window.location.href='../sing-in.html'" ><img src="../../assets/svg/header/sign-in.svg">  Sign in</button>
+</header>
+
+<div class="filter">
+    <button type="button" id="all">All</button>
+    <button type="button" id="scooters">scooter</button>
+    <button type="button" id="tuk-tuk">tuk-tuk</button>
+    <button type="button" id="car">car</button>
+    <button type="button" id="van">van</button>
+    price by :
+    <select name="price" id="price">
+        <option value="h-l">Highest to Lowest</option>
+        <option value="l-h">Lowest to Highest</option>
+    </select>
+    <button type="submit">Filter the vehicals</button>
+</div>
+
+
+<div id="vehicle-container" class="vehicle-grid">
+</div>
+
+<footer>
+    <div class="intro">
+        <h3>LankaDrive</h3>
+        <p>
+            Premium overland transport across Sri Lanka. Curated self-drive rentals and licensed private chauffeur
+            services with 24/7 tourist assistance.
+        </p>
+    </div>
+    <div class="quickNav">
+        <h4>Quick Navigation</h4>
+        <nav>
+            <a href="../../index.html"><img src="../../assets/svg/footer/home.svg"> Home</a>
+            <a href="../../index.html#contact-us"><img src="../../assets/svg/footer/contact-us.svg"> Contact us</a>
+            <a href="../../index.html#about"><img src="../../assets/svg/footer/about.svg"> About</a>
+            <a href="#"><img src="../../assets/svg/footer/vehical.svg"> Vehicals</a>
+        </nav>
+    </div>
+    <div class="location">
+        <h4>Islandwide Pickup Hubs</h4>
+        <ul>
+            <li><img src="../../assets/svg/footer/airport.svg">Airport (Katunayake)</li>
+            <li><img src="../../assets/svg/footer/kandy.svg">Kandy Lake Central Hub</li>
+            <li><img src="../../assets/svg/footer/mirissa.svg">Mirissa Beach Coastal Hub</li>
+            <li><img src="../../assets/svg/footer/ella.svg">Ella Town Highlands Station</li>
+            <li><img src="../../assets/svg/footer/fort.svg">Galle Fort Heritage Hub</li>
+        </ul>
+    </div>
+    <div class="assistant">
+        <h4>Tourist Assistance</h4>
+        <div class="tel_box">
+            <span class="title">24/7 Emergency Hotline</span>
+            <span class="tel">+94 71 123 4567</span>
+        </div>
+    </div>
+</footer>
+
+<script src="../../controls/vehicals/vehical.js"></script>
+<script src="../../controls/vehicals/filter.js"></script>
+
+</body>
+</html>
+

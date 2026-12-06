@@ -1,0 +1,64 @@
+{
+  "rentals": [
+    {
+      "rentalId": "RENT-850",
+      "customerEmail": "senith@example.com",
+      "vehicleNumber": "WP-CAP-5678",
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-18",
+      "pickupLocation": "Gampaha Branch",
+      "dropoffLocation": "Colombo Main Hub",
+      "totalPriceLKR": 30000,
+      "status": "Completed",
+      "bookedAt": "2026-10-10T09:15:00Z"
+    },
+    {
+      "rentalId": "RENT-812",
+      "customerEmail": "senith@example.com",
+      "vehicleNumber": "WP-KA-3456",
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-03",
+      "pickupLocation": "Dehiwala Station",
+      "dropoffLocation": "Dehiwala Station",
+      "totalPriceLKR": 19000,
+      "status": "Completed",
+      "bookedAt": "2026-08-28T16:45:00Z"
+    },
+    {
+      "rentalId": "RENT-754",
+      "customerEmail": "senith@example.com",
+      "vehicleNumber": "WP-PB-7890",
+      "startDate": "2026-07-20",
+      "endDate": "2026-07-25",
+      "pickupLocation": "Colombo Main Hub",
+      "dropoffLocation": "Bandaranaike International Airport (CMB)",
+      "totalPriceLKR": 55000,
+      "status": "Completed",
+      "bookedAt": "2026-07-15T11:20:00Z"
+    },
+    {
+      "rentalId": "RENT-690",
+      "customerEmail": "senith@example.com",
+      "vehicleNumber": "WP-SLA-8765",
+      "startDate": "2026-06-10",
+      "endDate": "2026-06-11",
+      "pickupLocation": "Hunupitiya Station",
+      "dropoffLocation": "Gampaha Branch",
+      "totalPriceLKR": 8500,
+      "status": "Completed",
+      "bookedAt": "2026-06-08T08:00:00Z"
+    },
+    {
+      "rentalId": "RENT-615",
+      "customerEmail": "senith@example.com",
+      "vehicleNumber": "WP-CBF-2341",
+      "startDate": "2026-05-05",
+      "endDate": "2026-05-08",
+      "pickupLocation": "Colombo Main Hub",
+      "dropoffLocation": "Colombo Main Hub",
+      "totalPriceLKR": 48000,
+      "status": "Completed",
+      "bookedAt": "2026-05-01T14:10:00Z"
+    }
+  ]
+}

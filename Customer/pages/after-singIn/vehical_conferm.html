@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Booking - LankaDrive</title>
+    <!-- Separate Stylesheet -->
+    <link rel="stylesheet" href="../../style/vehical_conferm.css">
+</head>
+<body>
+
+    <main class="register-container">
+        <div class="register-card">
+
+            <h1>Confirm Vehicle Booking</h1>
+            <p class="subtitle">Review your selected vehicle specifications and choose your pickup and drop-off schedule.</p>
+
+            <!-- Vehicle Visual Preview Banner -->
+            <div class="vehicle-preview-banner">
+                <img src="">
+                <div>
+                    <h3 id="bannerTitle"></h3>
+                    <p id="bannerSubtitle"></p>
+                </div>
+            </div>
+
+            <form id="confirmBookingForm">
+                <div class="section-title">
+                    Vehicle Specifications
+                </div>
+
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="vehicleNumber">REGISTRATION NUMBER</label>
+                        <input type="text" id="vehicleNumber" class="readonly-input" readonly>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="brandModel">BRAND & MODEL</label>
+                        <input type="text" id="brandModel" class="readonly-input" readonly>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="category">VEHICLE CATEGORY</label>
+                        <input type="text" id="category" class="readonly-input" readonly>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="fuelType">FUEL TYPE & RANGE</label>
+                        <input type="text" id="fuelType" class="readonly-input" readonly>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="seatingCapacity">SEATING CAPACITY</label>
+                        <input type="text" id="seatingCapacity" class="readonly-input" readonly>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="dailyRate">DAILY RENTAL RATE (LKR)</label>
+                        <input type="text" id="dailyRate" class="readonly-input" readonly>
+                    </div>
+                </div>
+
+                <div class="section-title">
+                    Pickup & Drop-Off Schedule
+                </div>
+
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="startDate">PICKUP DATE *</label>
+                        <input type="date" id="startDate" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="endDate">DROP-OFF DATE *</label>
+                        <input type="date" id="endDate" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="pickupLocation">PICKUP LOCATION *</label>
+                        <select id="pickupLocation" required>
+                            <option value="" disabled selected>Select a hub</option>
+                            <option value="airport">Airport (Katunayake)</option>
+                            <option value="kandy">Kandy Lake Central Hub</option>
+                            <option value="mirissa">Mirissa Beach Coastal Hub</option>
+                            <option value="ella">Ella Town Highlands Station</option>
+                            <option value="galle_fort">Galle Fort Heritage Hub</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="dropoffLocation">DROP-OFF LOCATION *</label>
+                        <select id="dropoffLocation" required>
+                            <option value="" disabled selected>Select a hub</option>
+                            <option value="airport">Airport (Katunayake)</option>
+                            <option value="kandy">Kandy Lake Central Hub</option>
+                            <option value="mirissa">Mirissa Beach Coastal Hub</option>
+                            <option value="ella">Ella Town Highlands Station</option>
+                            <option value="galle_fort">Galle Fort Heritage Hub</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="price-summary-box">
+                    <div>
+                        <span id="rentalDurationText">Total Estimated Rental (1 Day)</span>
+                        <small class="price-subtext">Includes comprehensive insurance & helmet</small>
+                    </div>
+                    <strong id="totalPriceDisplay">LKR 0</strong>
+                </div>
+
+                <button type="submit" class="btn-submit">Confirm Booking →</button>
+            </form>
+
+            <div class="signin-prompt">
+                <a href="vehical.html">← Cancel and Return to Vehicles</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Confirmation Controller Script -->
+    <script src="../../controls/vehical_conferm.js"></script>
+</body>
+</html>

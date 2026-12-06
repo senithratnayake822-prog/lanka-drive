@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Fleet Directory - LankaDrive Admin</title>
+    <link rel="stylesheet" href="../styles/see-vehicles.css">
+</head>
+<body>
+    
+    <main class="admin-container">
+        <div class="admin-card">
+            <div class="header-flex">
+                <div>
+                    <h1>Vehicle Fleet Directory</h1>
+                    <p class="subtitle">View and monitor all registered vehicles loaded from `vehicles.json`.</p>
+                </div>
+            </div>
+
+            <!-- Search / Filter Bar -->
+            <div class="search-bar-wrapper">
+                <input type="text" id="vehicleSearchInput" class="form-control" placeholder="Search by registration number, brand, model, or hub location...">
+            </div>
+
+            <!-- Responsive Table Container -->
+            <div class="table-responsive">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Photo</th>
+                            <th>Vehicle Number (PK)</th>
+                            <th>Brand & Model</th>
+                            <th>Category</th>
+                            <th>Hub Location</th>
+                            <th>Daily Rate (LKR)</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="vehiclesTableBody">
+                        <!-- Dynamic rows injected via JS -->
+                        <tr>
+                            <td colspan="7" class="text-center">Loading vehicle database...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Controller Script -->
+    <script src="../controls/seeVehicals.js"></script>
+</body>
+</html>

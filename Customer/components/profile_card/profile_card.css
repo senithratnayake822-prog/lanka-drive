@@ -1,0 +1,109 @@
+.profile-card {
+    width: 100%;
+    max-width: 1120px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 24px 28px;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.profile-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-avatar {
+    width: 84px;
+    height: 84px;
+    flex-shrink: 0;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+    background-color: #f1f5f9;
+}
+
+.profile-name-row {
+    margin-bottom: 4px;
+}
+
+.user-name {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.user-email {
+    margin: 0;
+    font-size: 13.5px;
+    color: #64748b;
+}
+
+.profile-stats {
+    display: flex;
+    align-items: stretch;
+    margin-left: auto;
+}
+
+.stat-item {
+    padding: 4px 24px;
+    border-left: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+
+.stat-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #64748b;
+    line-height: 1.3;
+}
+
+.stat-value {
+    display: flex;
+    align-items: center;
+}
+
+.active-bookings {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.btn-book {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: #047857;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.btn-book:hover {
+    background-color: #065f46;
+}

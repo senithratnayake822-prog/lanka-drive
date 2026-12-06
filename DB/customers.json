@@ -1,0 +1,17 @@
+{
+  "customers": [
+    {
+      "email": "senith@example.com",
+      "passwordHash": "123",
+      "fullName": "Senith Ratnayake",
+      "sex": "Male",
+      "country": "Sri Lanka",
+      "phoneNumber": "+94771234567",
+      "identityCardNumber": "200512345678",
+      "identityCardPhoto": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=",
+      "passportNumber": "N/A",
+      "passportPhoto": "",
+      "registeredAt": "2026-12-05T10:00:00Z"
+    }
+  ]
+}

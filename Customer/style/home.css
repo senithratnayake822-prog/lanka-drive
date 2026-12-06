@@ -1,0 +1,249 @@
+/* Hero Section */
+.hero {
+    padding: 70px 7%;
+    background-color: #ffffff;
+}
+
+.hero > div {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 48px;
+}
+
+.hero > div > div:first-child {
+    flex: 1;
+    min-width: 300px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.hero > div > div:last-child {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 480px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+    background-color: #f1f5f9;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+    display: block;
+}
+
+/* Shared Eyebrow Label */
+.green-font2 {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #047857;
+    margin-bottom: 10px;
+}
+
+/* About Us Section */
+.about {
+    padding: 80px 7%;
+    background-color: #f8fafc;
+}
+
+.about > div {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about > div > div:first-child {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 48px;
+}
+
+.about h2 {
+    margin-bottom: 12px;
+}
+
+.card-arrangment {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.Card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+}
+
+.Card h3 {
+    margin-bottom: 10px;
+}
+
+.Card p {
+    font-size: 14px;
+}
+
+.progress {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.progress .green-font1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.progress .gray-font {
+    font-size: 13px;
+    font-weight: 500;
+    color: #64748b;
+}
+
+/* Contact Us Section */
+section:last-of-type {
+    padding: 80px 7%;
+    background-color: #ffffff;
+}
+
+section:last-of-type > div {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+section:last-of-type > div > div:first-child {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+section:last-of-type h2 {
+    margin-bottom: 10px;
+}
+
+section:last-of-type > div > div:nth-child(2) {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+section:last-of-type > div > div:nth-child(2) > div:first-child {
+    margin-bottom: 24px;
+}
+
+section:last-of-type h3 {
+    margin-bottom: 6px;
+}
+
+section:last-of-type form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+section:last-of-type form > div:first-child {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+section:last-of-type form label,
+section:last-of-type form labe {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #64748b;
+}
+
+section:last-of-type form input,
+section:last-of-type form textarea {
+    width: 100%;
+    margin-top: 6px;
+    padding: 11px 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    font-family: inherit;
+    font-size: 14px;
+    color: #0f172a;
+}
+
+section:last-of-type form input:focus,
+section:last-of-type form textarea:focus {
+    outline: none;
+    border-color: #047857;
+    background-color: #ffffff;
+}
+
+section:last-of-type form button[type="submit"] {
+    width: 100%;
+    padding: 12px 20px;
+}
+
+/* Social Links Below Form */
+section:last-of-type > div > div:last-child {
+    text-align: center;
+    margin-top: 32px;
+}
+
+.gray-font2 {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 14px;
+}
+
+section:last-of-type > div > div:last-child > div {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+section:last-of-type > div > div:last-child a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+}
+
+section:last-of-type > div > div:last-child a:hover {
+    border-color: #047857;
+}
+
+section:last-of-type > div > div:last-child img {
+    width: 20px;
+    height: 20px;
+}

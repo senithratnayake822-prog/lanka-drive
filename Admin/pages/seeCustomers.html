@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Directory - LankaDrive Admin</title>
+    <link rel="stylesheet" href="../styles/see-customers.css">
+</head>
+<body>
+    
+    <main class="admin-container">
+        <div class="admin-card">
+            <div class="header-flex">
+                <div>
+                    <h1>Customer Directory</h1>
+                    <p class="subtitle">View and monitor all registered customer accounts loaded from `customers.json`.</p>
+                </div>
+            </div>
+
+            <!-- Search / Filter Bar -->
+            <div class="search-bar-wrapper">
+                <input type="text" id="customerSearchInput" class="form-control" placeholder="Search by name, email, or NIC...">
+            </div>
+
+            <!-- Responsive Table Container -->
+            <div class="table-responsive">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Full Name</th>
+                            <th>Email Address</th>
+                            <th>Phone Number</th>
+                            <th>NIC / Passport</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="customersTableBody">
+                        <!-- Dynamic rows injected via JS -->
+                        <tr>
+                            <td colspan="6" class="text-center">Loading customer database...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Controller Script -->
+    <script src="../controls/seeCustomers.js"></script>
+</body>
+</html>

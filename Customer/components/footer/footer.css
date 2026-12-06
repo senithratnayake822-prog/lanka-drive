@@ -1,0 +1,103 @@
+footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 48px;
+    padding: 50px 7%;
+    background-color: #f7f9fb;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #64748b;
+}
+
+footer > div {
+    flex: 1;
+    min-width: 200px;
+}
+
+footer h3{
+    margin: 0 0 16px 0;
+    font-size: 28px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+footer h4 {
+    margin: 0 0 16px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.intro p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.quickNav nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.quickNav a {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.quickNav a:hover {
+    color: #047857;
+}
+
+.quickNav a img{
+    width: 16px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.location ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.location li {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.location li img {
+    width: 18px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.tel_box {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.title {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #64748b;
+}
+
+.tel {
+    font-size: 18px;
+    font-weight: 700;
+    color: #047857;
+}
