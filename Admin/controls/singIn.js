@@ -30,8 +30,8 @@ document.getElementById("adminSignInForm").addEventListener("submit", async func
 
         alert(`Welcome back, Admin ${matchedAdmin.name}!`);
 
-        // Redirect to admin dashboard (update filename as needed)
-        window.location.href = "dashboard.html";
+        // Redirect to admin dashboard
+        window.location.href = "pages/seeVehicals.html";
 
     } catch (error) {
         console.error("Admin sign-in error:", error);

@@ -8,7 +8,7 @@ document.getElementById("addAdminForm").addEventListener("submit", async functio
         // Fetch existing admins from DB file simulation
         let adminsList = [];
         try {
-            const response = await fetch("../DB/admins.json");
+            const response = await fetch("../../DB/admins.json");
             if (response.ok) {
                 const data = await response.json();
                 adminsList = data.admins || [];

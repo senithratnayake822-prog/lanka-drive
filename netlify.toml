@@ -1,2 +1,7 @@
 [build]
   publish = "."
+
+[[redirects]]
+  from = "/admin"
+  to = "/Admin/indexAdmin.html"
+  status = 200

@@ -63,7 +63,7 @@ function renderTable(customersList) {
 async function loadCustomersData() {
     let list = [];
     try {
-        const response = await fetch("../DB/customers.json");
+        const response = await fetch("../../DB/customers.json");
         if (response.ok) {
             const data = await response.json();
             list = data.customers || [];

@@ -108,7 +108,7 @@ document.addEventListener("DOMContentLoaded", async function () {
 async function loadVehiclesData() {
     let list = [];
     try {
-        const response = await fetch("../DB/vehicles.json");
+        const response = await fetch("../../DB/vehicles.json");
         if (response.ok) {
             const data = await response.json();
             list = data.vehicles || [];

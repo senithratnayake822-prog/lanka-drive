@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         // Loop through each vehicle in vehicles.json
         vehicles.forEach(vehicle => {
             const cardWrapper = document.createElement('div');
-            
+
             // Build the card using template literals with exact paths to SVGs
             cardWrapper.innerHTML = `
                 <div class="vehical-card">
@@ -75,10 +75,10 @@ document.addEventListener("DOMContentLoaded", async () => {
 // Booking action trigger function (does not pass raw data objects)
 function handleBooking(vehicleNumber) {
     console.log(`Booking initiated for vehicle ID: ${vehicleNumber}`);
-    
+
     // Optional: Save selected ID to localStorage for your booking checkout page
     localStorage.setItem("selectedVehicleNumber", vehicleNumber);
-    
+
     // Redirect user to the booking confirmation page
-    window.location.href = 'vehical_conferm.html';
+    window.location.href = "../after-singIn/vehical_conferm.html";
 }

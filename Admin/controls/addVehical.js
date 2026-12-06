@@ -39,7 +39,7 @@ document.getElementById("addVehicleForm").addEventListener("submit", async funct
         // Load existing fleet from local storage cache or DB file simulation
         let vehiclesList = [];
         try {
-            const response = await fetch("../DB/vehicles.json");
+            const response = await fetch("../../DB/vehicles.json");
             if (response.ok) {
                 const data = await response.json();
                 vehiclesList = data.vehicles || [];

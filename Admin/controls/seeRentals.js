@@ -67,7 +67,7 @@ function renderTable(rentalsList) {
 async function loadRentalsData() {
     let list = [];
     try {
-        const response = await fetch("../DB/rentals.json");
+        const response = await fetch("../../DB/rentals.json");
         if (response.ok) {
             const data = await response.json();
             list = data.rentals || [];
