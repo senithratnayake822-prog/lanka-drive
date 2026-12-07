@@ -66,14 +66,3 @@ document.addEventListener("DOMContentLoaded", async () => {
         container.innerHTML = "<p>Unable to load vehicles at this time.</p>";
     }
 });
-
-// Booking action trigger function (does not pass raw data objects)
-function handleBooking(vehicleNumber) {
-    console.log(`Booking initiated for vehicle ID: ${vehicleNumber}`);
-
-    // Optional: Save selected ID to localStorage for your booking checkout page
-    localStorage.setItem("selectedVehicleNumber", vehicleNumber);
-
-    // Redirect user to the booking confirmation page
-    window.location.href = "../after-singIn/vehical_conferm.html";
-}
