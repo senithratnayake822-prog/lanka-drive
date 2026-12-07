@@ -1,16 +1,52 @@
 {
   "rentals": [
     {
-      "rentalId": "RENT-983",
+      "rentalId": "RENT-1001",
       "customerEmail": "senith@example.com",
       "vehicleNumber": "WP-CAB-1234",
-      "startDate": "2026-11-12",
-      "endDate": "2026-11-15",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-13",
       "pickupLocation": "Colombo Main Hub",
-      "dropoffLocation": "Kandy City Hub",
+      "dropoffLocation": "Colombo Main Hub",
       "totalPriceLKR": 36000,
       "status": "Confirmed",
-      "bookedAt": "2026-12-07T07:40:00Z"
+      "bookedAt": "2026-12-07T08:30:00Z"
+    },
+    {
+      "rentalId": "RENT-1002",
+      "customerEmail": "senith@example.com",
+      "vehicleNumber": "WP-SCO-9988",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-16",
+      "pickupLocation": "Colombo Main Hub",
+      "dropoffLocation": "Colombo Main Hub",
+      "totalPriceLKR": 5000,
+      "status": "Confirmed",
+      "bookedAt": "2026-12-07T08:35:00Z"
+    },
+    {
+      "rentalId": "RENT-1003",
+      "customerEmail": "senith@example.com",
+      "vehicleNumber": "WP-TUK-4455",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-21",
+      "pickupLocation": "Galle Fort Branch",
+      "dropoffLocation": "Galle Fort Branch",
+      "totalPriceLKR": 12000,
+      "status": "Confirmed",
+      "bookedAt": "2026-12-07T08:40:00Z"
+    },
+    {
+      "rentalId": "RENT-1004",
+      "customerEmail": "senith@example.com",
+      "vehicleNumber": "CP-KDH-3456",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-28",
+      "pickupLocation": "Kandy City Hub",
+      "dropoffLocation": "Colombo Main Hub",
+      "totalPriceLKR": 110000,
+      "status": "Confirmed",
+      "bookedAt": "2026-12-07T08:45:00Z"
     }
   ]
 }
