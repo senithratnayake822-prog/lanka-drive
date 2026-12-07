@@ -1,112 +1,16 @@
 {
   "rentals": [
     {
-      "rentalId": "RENT-850",
-      "customerEmail": "senith@example.com",
-      "vehicleNumber": "WP-CAP-5678",
-      "startDate": "2026-10-15",
-      "endDate": "2026-10-18",
-      "pickupLocation": "Airport (Katunayake)",
-      "dropoffLocation": "Kandy Lake Central Hub",
-      "totalPriceLKR": 32000,
-      "status": "Completed",
-      "bookedAt": "2026-10-10T09:15:00Z"
-    },
-    {
-      "rentalId": "RENT-812",
-      "customerEmail": "senith@example.com",
-      "vehicleNumber": "WP-KA-3456",
-      "startDate": "2026-09-01",
-      "endDate": "2026-09-03",
-      "pickupLocation": "Kandy Lake Central Hub",
-      "dropoffLocation": "Ella Town Highlands Station",
-      "totalPriceLKR": 21000,
-      "status": "Completed",
-      "bookedAt": "2026-08-28T16:45:00Z"
-    },
-    {
-      "rentalId": "RENT-754",
-      "customerEmail": "senith@example.com",
-      "vehicleNumber": "WP-PB-7890",
-      "startDate": "2026-07-20",
-      "endDate": "2026-07-25",
-      "pickupLocation": "Airport (Katunayake)",
-      "dropoffLocation": "Mirissa Beach Coastal Hub",
-      "totalPriceLKR": 55000,
-      "status": "Completed",
-      "bookedAt": "2026-07-15T11:20:00Z"
-    },
-    {
-      "rentalId": "RENT-690",
-      "customerEmail": "senith@example.com",
-      "vehicleNumber": "WP-SLA-8765",
-      "startDate": "2026-06-10",
-      "endDate": "2026-06-11",
-      "pickupLocation": "Mirissa Beach Coastal Hub",
-      "dropoffLocation": "Galle Fort Heritage Hub",
-      "totalPriceLKR": 9500,
-      "status": "Completed",
-      "bookedAt": "2026-06-08T08:00:00Z"
-    },
-    {
-      "rentalId": "RENT-615",
-      "customerEmail": "senith@example.com",
-      "vehicleNumber": "WP-CBF-2341",
-      "startDate": "2026-05-05",
-      "endDate": "2026-05-08",
-      "pickupLocation": "Ella Town Highlands Station",
-      "dropoffLocation": "Airport (Katunayake)",
-      "totalPriceLKR": 50000,
-      "status": "Completed",
-      "bookedAt": "2026-05-01T14:10:00Z"
-    },
-    {
-      "rentalId": "RENT-540",
+      "rentalId": "RENT-983",
       "customerEmail": "senith@example.com",
       "vehicleNumber": "WP-CAB-1234",
-      "startDate": "2026-04-12",
-      "endDate": "2026-04-16",
-      "pickupLocation": "Airport (Katunayake)",
-      "dropoffLocation": "Kandy Lake Central Hub",
-      "totalPriceLKR": 52000,
-      "status": "Completed",
-      "bookedAt": "2026-04-05T10:00:00Z"
-    },
-    {
-      "rentalId": "RENT-492",
-      "customerEmail": "senith@example.com",
-      "vehicleNumber": "WP-CAA-9012",
-      "startDate": "2026-03-01",
-      "endDate": "2026-03-05",
-      "pickupLocation": "Kandy Lake Central Hub",
-      "dropoffLocation": "Ella Town Highlands Station",
-      "totalPriceLKR": 60000,
-      "status": "Completed",
-      "bookedAt": "2026-02-24T14:30:00Z"
-    },
-    {
-      "rentalId": "RENT-410",
-      "customerEmail": "senith@example.com",
-      "vehicleNumber": "WP-WMA-4321",
-      "startDate": "2026-02-10",
-      "endDate": "2026-02-15",
-      "pickupLocation": "Airport (Katunayake)",
-      "dropoffLocation": "Galle Fort Heritage Hub",
-      "totalPriceLKR": 120000,
-      "status": "Completed",
-      "bookedAt": "2026-02-01T09:00:00Z"
-    },
-    {
-      "rentalId": "RENT-355",
-      "customerEmail": "senith@example.com",
-      "vehicleNumber": "WP-CAR-6543",
-      "startDate": "2026-01-15",
-      "endDate": "2026-01-18",
-      "pickupLocation": "Mirissa Beach Coastal Hub",
-      "dropoffLocation": "Airport (Katunayake)",
-      "totalPriceLKR": 58000,
-      "status": "Completed",
-      "bookedAt": "2026-01-10T12:15:00Z"
+      "startDate": "2026-11-12",
+      "endDate": "2026-11-15",
+      "pickupLocation": "Colombo Main Hub",
+      "dropoffLocation": "Kandy City Hub",
+      "totalPriceLKR": 36000,
+      "status": "Confirmed",
+      "bookedAt": "2026-12-07T07:40:00Z"
     }
   ]
 }

@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", async () => {
             <div class="profile-card">
                 <div class="profile-left">
                     <div class="profile-avatar">
-                        <img src="${currentUser.identityCardPhoto || '../assets/images/home-page.jpeg'}" alt="${currentUser.fullName}">
+                        <img src="${currentUser.identityCardPhoto}" alt="${currentUser.fullName}">
                     </div>
                     <div class="profile-info">
                         <div class="profile-name-row">
@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                      </div>
                  </div>
                 <div class="profile-action">
-                    <button type="button" class="btn-book" onclick="window.location.href='after-singIn/vehical.html'">
+                    <button type="button" class="btn-book" onclick="window.location.href='vehical.html'">
                         + Book Another Vehicle
                     </button>
                 </div>

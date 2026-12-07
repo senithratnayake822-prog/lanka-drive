@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 <div class="history-card">
                     <div class="vehicle-info">
                         <div class="vehicle-image">
-                            <img src="${vehicle.image || '../../assets/images/home-page.jpeg'}" alt="${vehicle.brand} ${vehicle.model}">
+                            <img src="${vehicle.image}" alt="${vehicle.brand} ${vehicle.model}">
                         </div>
                         <div class="vehicle-details">
                             <h3 class="vehicle-title">${vehicle.brand} ${vehicle.model} (${vehicle.vehicleNumber})</h3>
